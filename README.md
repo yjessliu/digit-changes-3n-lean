@@ -1,5 +1,7 @@
 # Binary digit changes of powers of 3: a Lean proof of F(N) ≥ N^{3/2}/35
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24875375.svg)](https://doi.org/10.5281/zenodo.24875375)
+
 This repository contains a complete Lean 4 + Mathlib proof of the following theorem.
 
 **Theorem.** For an integer x ≥ 1, let `changes x` be the number of places where adjacent binary digits of x differ, after
