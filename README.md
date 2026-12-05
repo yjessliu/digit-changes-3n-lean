@@ -56,7 +56,7 @@ i.e. only Lean's three standard axioms: no `sorry`, no `native_decide`, no added
 ## Use of generative AI
 
 The proof was found by AI agents (Anthropic Claude models, run in Claude Code) directed by the author, on 1 December 2026.
-It was checked by independent AI referee passes, and this Lean formalization was written by an AI agent on
+It was checked by an independent AI referee pass (which found a needed fix, later confirmed by the formalization), and this Lean formalization was written by an AI agent on
 5 December 2026. Literature searches were also AI-run. The author directed the research and is responsible for the
 content; trust in the theorem rests on the Lean check above, which anyone can rerun.
 
