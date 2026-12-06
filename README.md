@@ -53,6 +53,33 @@ i.e. only Lean's three standard axioms: no `sorry`, no `native_decide`, no added
 | `Algebra.lean` | the counting recursion and the square-root telescoping |
 | `Main.lean` | small m (F(m) ≥ 2m), large m (explicit constants), and the main theorem |
 
+## Conditional results under the abc conjecture (added in v1.1)
+
+`X2x3/ABCStatement.lean`, `X2x3/ABC.lean`, `X2x3/ABCD.lean` prove what the abc conjecture would give for the same problem.
+**abc is never assumed as an axiom.** It appears only as the hypothesis
+
+```lean
+def ABCBound (f : ℝ → ℝ) : Prop :=
+  ∀ a b c : ℕ, 0 < a → 0 < b → a + b = c → Nat.Coprime a b → (c : ℝ) ≤ f (rad (a * b * c))
+```
+
+with `rad n` the product of the distinct primes dividing `n`, and `longestRun x` the longest block of equal binary digits of `x`.
+
+| Lean name | Statement (informal) |
+|---|---|
+| `abc_A` | if `ABCBound f` with `f` increasing on `[1, ∞)`, then for every `n` there is `e ≤ n` with `3^n/3^e ≤ f(12·3^n/(2^ℓ·9^e))`, `ℓ = longestRun(3^n)` |
+| `abc_B` | abc with exponent `1+η` (`f(R) = K·R^(1+η)`): `longestRun(3^n) ≤ η/(1+η)·n·log₂3 + log₂12 + log₂K/(1+η)` |
+| `runs_C` | (unconditional) for odd `x`: `#bits(x) ≤ longestRun(x)·(changes x − 1)` |
+| `abc_C` | under `abc_B`'s hypothesis: lower bounds for `changes(3^n)` and for `F m` |
+| `abc_D_run` | Robert–Stewart–Tenenbaum form `f(R) = max(C₀, R·exp(κ√(log R*/log log R*)))`, `R* = max(R,16)`: `longestRun(3^n) ≤ C·√(n/log n)` for large `n` |
+| `abc_D_F` | same hypothesis: `F m ≥ c·m^{3/2}·√(log m)` for large `m` |
+
+For comparison, the unconditional theorem above gives `F m ≥ m^{3/2}/35`: under the strongest explicit form of abc the bound
+improves only by a factor `√(log m)`, and fixed-exponent abc gives much less. (In the RST form, the `max` with `C₀` covers the
+finitely many triples of small radical; that finiteness is the S-unit theorem and is not part of the Lean statement.)
+
+`lake env lean AxiomsABC.lean` prints `[propext, Classical.choice, Quot.sound]` for each of these.
+
 ## Use of generative AI
 
 The proof was found by AI agents (Anthropic Claude models, run in Claude Code) directed by the author, on 1 December 2026.

@@ -1,8 +1,21 @@
 {
   "title": "Binary digit changes of powers of 3: a Lean proof of F(N) >= N^{3/2}/35",
   "upload_type": "software",
-  "creators": [{"name": "Liu, Jess", "affiliation": "CUNY Graduate Center"}],
-  "description": "Lean 4 + Mathlib proof that the total number of binary digit changes of 3^0, ..., 3^(m-1) is at least m^{3/2}/35 for every m >= 1. Use of generative AI: the proof was found by AI agents (Anthropic Claude) directed by the author, refereed by AI agents, and formalized in Lean by an AI agent (December 2026); correctness rests on the Lean check (axioms: propext, Classical.choice, Quot.sound).",
+  "creators": [
+    {
+      "name": "Liu, Jess",
+      "affiliation": "CUNY Graduate Center"
+    }
+  ],
+  "description": "Lean 4 + Mathlib proof that the total number of binary digit changes of 3^0, ..., 3^(m-1) is at least m^{3/2}/35 for every m >= 1. Use of generative AI: the proof was found by AI agents (Anthropic Claude) directed by the author, refereed by AI agents, and formalized in Lean by an AI agent (December 2026); correctness rests on the Lean check (axioms: propext, Classical.choice, Quot.sound). v1.1 adds conditional results under the abc conjecture (abc only as a hypothesis, never an axiom): fixed-exponent abc bounds the longest binary run of 3^n; the Robert-Stewart-Tenenbaum form gives F(m) >= c m^{3/2} sqrt(log m).",
   "license": "Apache-2.0",
-  "keywords": ["powers of 3", "binary digits", "digit changes", "Lean 4", "formal verification", "number theory"]
+  "keywords": [
+    "powers of 3",
+    "binary digits",
+    "digit changes",
+    "Lean 4",
+    "formal verification",
+    "number theory"
+  ],
+  "version": "1.1"
 }
