@@ -89,7 +89,7 @@ content; trust in the theorem rests on the Lean check above, which anyone can re
 
 ## Author
 
-Jess Liu, CUNY Graduate Center.
+Jessica Liu, CUNY Graduate Center.
 
 ## License
 
