@@ -3,7 +3,7 @@ message: "If you use this, please cite it as below."
 title: "Binary digit changes of powers of 3: a Lean proof of F(N) >= N^{3/2}/35"
 authors:
   - family-names: Liu
-    given-names: Jess
+    given-names: Jessica
     affiliation: "CUNY Graduate Center"
 version: "1.1"
 date-released: 2026-12-05

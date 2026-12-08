@@ -10,6 +10,11 @@ Let F(m) = Σ_{n<m} changes(3^n). Then for every m ≥ 1,
 
     F(m) ≥ m^{3/2} / 35.
 
+The two padded ends matter for small m. Every power of 3 is odd, so the two end zeros add 2 to each `changes(3^n)`, and
+F(m) ≥ 2m holds for that reason alone. For m ≤ 4900 the proof uses only this (`small_case`); the bound m^{3/2}/35 beats
+2m only for m > 4900. If one counted only the changes inside the binary string, the stated bound would fail for small m
+(for m = 1 the count is 0). The growth rate m^{3/2} is not affected, since F(m) − 2m ≥ m^{3/2}/35 − 2m.
+
 Since the first m powers of 3 have about (log₂3/2)·m² binary digits in total, the conjecture is that F(m) grows like m².
 The best bound we found in print is F(m) ≫ m (log m)^{3/2−ε} (M. Fuchs, J. Théor. Nombres Bordeaux 14 (2002)).
 
