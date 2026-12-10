@@ -4,6 +4,8 @@
 
 This repository contains a complete Lean 4 + Mathlib proof of the following theorem.
 
+**Note.** The accompanying note, with the informal proof, examples and literature, is aiXiv:2612.03224 (https://aixiv.online/abs/2612.03224).
+
 **Theorem.** For an integer x ≥ 1, let `changes x` be the number of places where adjacent binary digits of x differ, after
 putting a 0 at each end of the binary string. (For odd x this is the number of digit changes inside the string, plus 2.)
 Let F(m) = Σ_{n<m} changes(3^n). Then for every m ≥ 1,
